@@ -1,20 +1,20 @@
 {
-  "name": "kyber_py",
-  "package": "kyber-py",
-  "version": "1.0.0",
-  "title": "مكتبة kyber_py — مكتبة kyber_py للغة APL للغة APL",
-  "description": "مكتبة kyber_py للغة APL. كلمات عربية للغة APL تلف حزمة kyber_py.",
-  "entry": "kyber_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kyber-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kyber_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kyber_py"
+ "name": "kyber_py",
+ "package": "kyber-py",
+ "version": "1.0.0",
+ "title": "مكتبة kyber_py للغة APL",
+ "description": "مكتبة kyber_py للغة APL. كلمات عربية للغة APL تلف حزمة kyber_py.",
+ "entry": "kyber_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kyber-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kyber_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kyber_py"
 }
