@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kyber_py للغة APL
 
 مكتبة kyber_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kyber_py`.
